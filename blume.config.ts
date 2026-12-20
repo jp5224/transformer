@@ -9,11 +9,11 @@ export default defineConfig({
 
   deployment: {
     // ⭕️ GitHub Pages（本番）の時は "/Blume"、ローカルの時は空文字または未指定（ルート）にします
-    base: isProd ? "/AttentionIsAllYouNeed_jp" : "", 
+    base: isProd ? "/transformer" : "", 
 
     // ⭕️ GitHub Pages（本番）の時は完全なURL、ローカルの時はローカルサーバーのURLにします
     site: isProd 
-      ? "https://at5224.github.io/AttentionIsAllYouNeed_jp" 
+      ? "https://at5224.github.io" 
       : "http://localhost:4321",
   },
 });
