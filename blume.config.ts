@@ -5,7 +5,13 @@ const isProd = process.env.GITHUB_ACTIONS === "true";
 
 export default defineConfig({
   title: "Transformer. Jp.",
-  description: "Documentation powered by Blume.",
+  description: "Transformerに関する日本語ドキュメント・解説サイトです。", // サイトの内容に合わせて変更
+
+  seo: {
+    og: {
+      enabled: false, // 日本語OGP画像の文字化け防止（自前のOGP画像を使う場合もfalse）
+    },
+  },
 
   // 1. Pagefindに日本語サイトとして認識させる（CJK単語分割の有効化）
   i18n: {
