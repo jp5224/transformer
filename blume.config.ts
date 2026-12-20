@@ -4,8 +4,8 @@ import { pagefind } from "blume/search";
 const isProd = process.env.GITHUB_ACTIONS === "true";
 
 export default defineConfig({
-  title: "Transformer. Jp.",
-  description: "Transformerに関する日本語ドキュメント・解説サイトです。", // サイトの内容に合わせて変更
+  title: "Transformer,Tensor,Torch. Jp.",
+  description: "Transformer、Tensor、Torchに関する日本語ドキュメント・解説サイトです。", // サイトの内容に合わせて変更
 
   seo: {
     og: {
