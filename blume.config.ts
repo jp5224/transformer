@@ -4,7 +4,7 @@ import { defineConfig } from "blume";
 const isProd = process.env.GITHUB_ACTIONS === "true";
 
 export default defineConfig({
-  title: "Attention Is All You Need. Jp.",
+  title: "Transformer. Jp.",
   description: "Documentation powered by Blume.",
 
   deployment: {
